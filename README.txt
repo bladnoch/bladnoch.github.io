@@ -1,3 +1,11 @@
+Dounguk Kim — personal site
+https://bladnoch.github.io/
+
+Static single page built on the "Read Only" template by HTML5 UP.
+Edit index.html and push to main; GitHub Pages serves the root of main.
+
+---
+
 Read Only by HTML5 UP
 html5up.net | @ajlkn
 Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
